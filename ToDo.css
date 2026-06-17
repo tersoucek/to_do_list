@@ -1,0 +1,175 @@
+body
+{
+    font-family: Inter, sans-serif;
+}
+.todoapp
+{
+    display: flex;
+
+}
+#addBtn {
+    width: 125px;
+    height: 40px;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    background-color: #6C63FF;
+    color: #f8f7ff;
+}
+.logo
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon
+{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #6C63FF;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sidebar ul
+{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+.sidebar a
+{
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: #131313;
+    background-color: transparent;
+    transition: 0.3s;
+}
+.sidebar a:hover
+{
+    background-color: #f2eefc;
+    color: #6C63FF;
+    border-radius: 10px;
+}
+.sidebar
+{
+    color: #131313;
+    width: 250px;
+    border-radius: 20px;
+    margin: 0 10px 0 0;
+    padding: 10px;
+}
+.sidebar h2
+{
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.sidebar i
+{
+    padding: 0 5px 0 0;
+}
+.main-content
+{
+    border-radius: 20px;
+}
+.intro-header
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+#saveTaskBtn
+{
+    width: 125px;
+    height: 35px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: #6C63FF;
+    color: #f8f7ff;
+}
+.tasks-filters
+{
+    display: flex;
+    gap: 10px;
+}
+.tasks-filters button
+{
+    border-radius: 10px;
+    width: 95px;
+    height: 35px;
+    border: none;
+    cursor: pointer;
+}
+.form
+{
+    display: flex;
+    gap: 20px;
+    align-items: end;
+}
+.form-group
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+input, select
+{
+    padding: 0 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: solid 2px gray;
+    height: 35px;
+    width: 160px;
+}
+
+.task-form h3
+{
+    color: #3f34e6;
+    font-weight: 600;
+}
+.checkBtn
+{
+    color: #018301;
+    background-color: rgba(170, 223, 170, 0.44);
+    border-radius: 10px;
+    border: none;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+
+}
+.deleteBtn
+{
+    color: darkred;
+    background-color: rgba(216, 132, 132, 0.55);
+    border-radius: 10px;
+    border: none;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+}
+#searchInput
+{
+    border-radius: 20px;
+}
+.stats
+{
+    display: flex;
+    gap: 20px;
+}

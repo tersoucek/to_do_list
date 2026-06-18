@@ -1,6 +1,7 @@
 body
 {
     font-family: Inter, sans-serif;
+    background-color: #dcdbe1;
 }
 .todoapp
 {
@@ -21,6 +22,7 @@ body
 
     background-color: #6C63FF;
     color: #f8f7ff;
+
 }
 .logo
 {
@@ -70,6 +72,8 @@ body
     border-radius: 20px;
     margin: 0 10px 0 0;
     padding: 10px;
+    border: none;
+    background-color: #f7f6f8;
 }
 .sidebar h2
 {
@@ -84,6 +88,9 @@ body
 .main-content
 {
     border-radius: 20px;
+    background-color: #f7f6f8;
+    padding: 15px 0 0 15px;
+    width: 100%;
 }
 .intro-header
 {
@@ -164,10 +171,27 @@ input, select
     height: 30px;
     cursor: pointer;
 }
-#searchInput
+.search-bar
 {
-    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    width: 300px;
+    padding: 0 15px;
+    background-color: white;
+    border-radius: 25px;
 }
+.search-bar i
+{
+    color: gray;
+    margin-right: 10px;
+}
+.search-bar input
+{
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
 .stats
 {
     display: flex;
